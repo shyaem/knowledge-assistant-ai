@@ -14,6 +14,21 @@
             "name": "Render PostgreSQL",
             "database": "knowledge_assistant_ai",
             "username": "knowledge_assistant_ai_user"
+        },
+        {
+            "pgOptions": {
+                "ssl": {
+                    "rejectUnauthorized": true
+                }
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "dpg-dco2k4l6e07s739fsiag-a.oregon-postgres.render.com",
+            "port": 5432,
+            "driver": "PostgreSQL",
+            "name": "render connection",
+            "database": "atlas_ai_2zms",
+            "username": "atlas_user"
         }
     ]
 }
